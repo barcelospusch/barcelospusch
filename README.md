@@ -25,8 +25,6 @@ occultations, small Solar System bodies and scientific project management.
 | :--- | :--- |
 | [occjs](https://github.com/barcelospusch/occjs) | JavaScript library for stellar occultations. |
 | [Carbon Studio](https://github.com/barcelospusch/carbon-studio) | Document development environment based on the Carbon language. |
-| SARA-NPCA | Asteroid candidate registration and monitoring system. |
-| SIG-NPCA | Integrated institutional management system. |
 | [NPCA](https://npca.vercel.app/) | Asteroid Research and Hunting Center. |
 
 ### Technologies & tools
